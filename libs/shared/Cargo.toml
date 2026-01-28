@@ -1,0 +1,18 @@
+[package]
+name = "shared"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+axum = { workspace = true }
+validator = { workspace = true }
+bcrypt = { workspace = true }
+argon2 = { workspace = true }
+chrono = { workspace = true }
+tracing = { workspace = true }
+sea-orm = { workspace = true }
+jsonwebtoken = "10.3.0"
+redis = "1.0.2"
